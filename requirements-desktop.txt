@@ -1,0 +1,5 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# Build tools are isolated in .venv-desktop; running the installer needs no Python.
+pywebview==6.2.1
+pythonnet==3.2.1
+pyinstaller==6.22.3
